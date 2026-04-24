@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TeenSkill Hub – Learn, Earn, Create</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #1f4fff;
+      color: #fff;
+      padding: 20px 10%;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 5px; }
+    header p { max-width: 600px; }
+
+    nav {
+      background: #142f80;
+      color: #fff;
+      padding: 10px 10%;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    main { padding: 30px 10%; }
+
+    section {
+      margin-bottom: 40px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    section h2 {
+      margin-bottom: 10px;
+      color: #1f4fff;
+    }
+    section p { margin-bottom: 10px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+
+    .card {
+      background: #f8f9ff;
+      border-radius: 8px;
+      padding: 15px;
+      border: 1px solid #e0e4ff;
+    }
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+      color: #142f80;
+    }
+
+    form {
+      display: grid;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    label {
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ccd2f0;
+      font-size: 0.95rem;
+      width: 100%;
+    }
+    textarea { min-height: 80px; resize: vertical; }
+
+    button {
+      background: #1f4fff;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      margin-top: 5px;
+      width: fit-content;
+    }
+    button:hover { background: #1638b8; }
+
+    .steps-list {
+      list-style: decimal;
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 10%;
+      font-size: 0.85rem;
+      color: #555;
+    }
+
+    @media (max-width: 600px) {
+      header, nav, main, footer { padding-left: 5%; padding-right: 5%; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>TeenSkill Hub</h1>
+    <p>
+      A teen‑safe digital services marketplace where young people can offer skills like editing,
+      design, notes, coding help, and digital art to people who need affordable, friendly support.
+    </p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#mission">Mission</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#services">Services</a>
+    <a href="#request-help">Request Help</a>
+    <a href="#become-seller">Become a Seller</a>
+    <a href="#digital-products">Digital Products</a>
+    <a href="#payments">Payments & Safety</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <!-- MISSION STATEMENT -->
+    <section id="mission">
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to give teens a safe place to <strong>learn, earn, and grow</strong> by using
+        their digital skills to help others. We believe young people deserve real opportunities to
+        practice creativity, build confidence, and earn fairly—without pressure, scams, or unsafe
+        environments.
+      </p>
+      <p>
+        TeenSkill Hub connects teens who can offer digital services with people who need affordable,
+        beginner‑friendly support. Everyone wins: customers get help, teens gain experience, and the
+        community grows stronger.
+      </p>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works">
+      <h2>How the Platform Works</h2>
+      <ol class="steps-list">
+        <li><strong>Explore services:</strong> Customers browse the types of help available (design, editing, notes, coding, and more).</li>
+        <li><strong>Request help:</strong> Customers fill in a simple request form describing what they need and their budget.</li>
+        <li><strong>Match with a teen:</strong> A teen seller with the right skills reviews the request and accepts the job.</li>
+        <li><strong>Agree on details:</strong> Both sides confirm the work, deadline, and price in clear, simple language.</li>
+        <li><strong>Safe payment:</strong> Payment is handled through a parent‑managed or supervised account (such as PayPal).</li>
+        <li><strong>Work delivered:</strong> The teen completes the work and sends it to the customer.</li>
+        <li><strong>Feedback & commission:</strong> The customer leaves a rating, and the platform keeps a small commission while the teen receives the rest.</li>
+      </ol>
+      <p style="margin-top:10px;">
+        Everything is designed to stay <strong>transparent, respectful, and safe</strong> for young people and customers.
+      </p>
+    </section>
+
+    <!-- SERVICES LIST -->
+    <section id="services">
+      <h2>Services You Can Find Here</h2>
+      <p>All services are digital, beginner‑friendly, and suitable for a teen‑safe environment.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Video Editing</h3>
+          <p>Basic cuts, subtitles, simple transitions, and social media‑ready clips.</p>
+        </div>
+        <div class="card">
+          <h3>Graphic & Logo Design</h3>
+          <p>Simple logos, banners, thumbnails, posters, and social media graphics.</p>
+        </div>
+        <div class="card">
+          <h3>Study Notes & Revision Packs</h3>
+          <p>Organised notes, summaries, and revision sheets for school subjects.</p>
+        </div>
+        <div class="card">
+          <h3>Basic Coding Help</h3>
+          <p>Beginner‑level help with HTML, CSS, simple scripts, and school projects.</p>
+        </div>
+        <div class="card">
+          <h3>Digital Art & Illustrations</h3>
+          <p>Custom character art, icons, simple illustrations, and concept sketches.</p>
+        </div>
+        <div class="card">
+          <h3>Other Digital Tasks</h3>
+          <p>Simple document formatting, slide decks, checklists, and more.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REQUEST HELP FORM -->
+    <section id="request-help">
+      <h2>Request Help</h2>
+      <p>
+        Need a logo, video edit, notes, or another digital service? Fill in this form and we’ll
+        connect you with a suitable teen creator.
+      </p>
+      <form>
+        <div>
+          <label for="customer-name">Your Name</label>
+          <input type="text" id="customer-name" name="customer-name" placeholder="e.g. Alex Khan" required />
+        </div>
+        <div>
+          <label for="customer-email">Email</label>
+          <input type="email" id="customer-email" name="customer-email" placeholder="you@example.com" required />
+        </div>
+        <div>
+          <label for="service-type">Type of Service</label>
+          <select id="service-type" name="service-type" required>
+            <option value="">Select a service</option>
+            <option value="video-editing">Video Editing</option>
+            <option value="logo-design">Logo / Graphic Design</option>
+            <option value="study-notes">Study Notes / Revision Packs</option>
+            <option value="coding-help">Basic Coding Help</option>
+            <option value="digital-art">Digital Art / Illustration</option>
+            <option value="other">Other Digital Task</option>
+          </select>
+        </div>
+        <div>
+          <label for="project-details">What do you need?</label>
+          <textarea id="project-details" name="project-details" placeholder="Describe your project, style, deadline, and any examples."></textarea>
+        </div>
+        <div>
+          <label for="budget">Approximate Budget (optional)</label>
+          <input type="text" id="budget" name="budget" placeholder="e.g. £10–£25" />
+        </div>
+        <button type="submit">Submit Request</button>
+      </form>
+    </section>
+
+    <!-- BECOME A SELLER FORM -->
+    <section id="become-seller">
+      <h2>Become a Teen Seller</h2>
+      <p>
+        Are you a teen with digital skills? Apply below to offer your services. We keep everything
+        safe, supportive, and beginner‑friendly.
+      </p>
+      <p><strong>Note:</strong> You may need a parent or guardian to supervise payments and communication.</p>
+      <form>
+        <div>
+          <label for="seller-name">Your Name</label>
+          <input type="text" id="seller-name" name="seller-name" placeholder="e.g. Sara Malik" required />
+        </div>
+        <div>
+          <label for="seller-age">Your Age</label>
+          <input type="number" id="seller-age" name="seller-age" min="13" max="19" placeholder="e.g. 16" required />
+        </div>
+        <div>
+          <label for="seller-email">Email</label>
+          <input type="email" id="seller-email" name="seller-email" placeholder="you@example.com" required />
+        </div>
+        <div>
+          <label for="skills">What can you offer?</label>
+          <textarea id="skills" name="skills" placeholder="List your skills (e.g. video editing, notes, logos, coding help)."></textarea>
+        </div>
+        <div>
+          <label for="experience">Experience (optional)</label>
+          <textarea id="experience" name="experience" placeholder="Tell us about any projects, school work, or practice you’ve done."></textarea>
+        </div>
+        <div>
+          <label for="parent-consent">Parent / Guardian Consent</label>
+          <select id="parent-consent" name="parent-consent" required>
+            <option value="">Select an option</option>
+            <option value="yes">Yes – I have permission and supervision.</option>
+            <option value="no">Not yet – I will speak to my parent/guardian.</option>
+          </select>
+        </div>
+        <button type="submit">Apply as Seller</button>
+      </form>
+    </section>
+
+    <!-- DIGITAL PRODUCTS SECTION -->
+    <section id="digital-products">
+      <h2>Digital Products</h2>
+      <p>
+        In addition to custom services, TeenSkill Hub can host ready‑made digital products created by
+        teen sellers.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>Study Note Packs</h3>
+          <p>Downloadable revision notes, topic summaries, and exam‑style question packs.</p>
+        </div>
+        <div class="card">
+          <h3>Design & Branding Kits</h3>
+          <p>Logo templates, colour palettes, social media post layouts, and thumbnail packs.</p>
+        </div>
+        <div class="card">
+          <h3>Presentation & Worksheet Templates</h3>
+          <p>Editable slides, worksheets, planners, and checklists for school or personal use.</p>
+        </div>
+      </div>
+      <p style="margin-top:10px;">
+        These products can be sold at low, accessible prices, giving teens another way to earn while
+        helping others learn and stay organised.
+      </p>
+    </section>
+
+    <!-- PAYMENTS & COMMISSION -->
+    <section id="payments">
+      <h2>Payments, Safety & Commission</h2>
+      <p>
+        Because this platform is designed for teens, payments are handled with extra care. We
+        encourage:
+      </p>
+      <ul class="steps-list">
+        <li><strong>Parent‑managed accounts:</strong> Payments can go through a parent or guardian’s PayPal or similar account.</li>
+        <li><strong>Clear agreements:</strong> Prices, deadlines, and expectations are agreed before work begins.</li>
+        <li><strong>No sharing of sensitive data:</strong> No one should share bank details, home addresses, or private information.</li>
+      </ul>
+      <p style="margin-top:10px;">
+        The platform earns a small <strong>commission</strong> on each job—for example, if a customer
+        pays £10, the teen might receive £8 and the platform keeps £2. This helps cover hosting,
+        moderation, and improvements while keeping services affordable.
+      </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact & Support</h2>
+      <p>
+        Have questions, safety concerns, or ideas to improve the platform? Reach out using the form
+        below.
+      </p>
+      <form>
+        <div>
+          <label for="contact-name">Name</label>
+          <input type="text" id="contact-name" name="contact-name" placeholder="Your name" required />
+        </div>
+        <div>
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" name="contact-email" placeholder="you@example.com" required />
+        </div>
+        <div>
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="contact-message" placeholder="Write your question or message here."></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    TeenSkill Hub &copy; 2026 &middot; Built for teens to learn, earn, and create safely.
+  </footer>
+</body>
+</html>
+
